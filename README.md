@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=anju-das-m" alt="anju-das-m" /></a> </p>
 
-- 🌱 I’m currently learning **MS Excel,PowerBI**
+- 🌱 I’m currently learning **MS Excel,PowerBI,MySQL,Python,Pandas**
 
 - 📫 How to reach me **anjudas683@yahoo.in**
 
